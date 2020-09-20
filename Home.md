@@ -1,6 +1,6 @@
 Welcome to the destinationspotter wiki!
 
-####Github Help
+### Github Help
 Recap on `git` commands:
 
 `git clone url` copies an online (remote) repository to your machine
